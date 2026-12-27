@@ -1,0 +1,45 @@
+body {
+  background-color: #141416; 
+  color: #d8d8d8;            /* Soft charcoal text */
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0 20px;
+}
+
+main {
+  max-width: 650px;          /* Comfortable book-like line width */
+  margin: 60px auto;
+}
+
+h1, h2 {
+  font-weight: normal;
+  line-height: 1.3;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 1.4em;
+}
+
+a {
+  color: #a8c0d8;           
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+nav {
+  margin: 40px 0;
+  padding-top: 20px;
+  border-top: 1px solid #333333;
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+}
